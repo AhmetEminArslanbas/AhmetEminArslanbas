@@ -115,10 +115,6 @@ FIRST Robotics Competition 2023 (Charged Up) robot kodu: tank şasi, kol, tutucu
 1–4 oyunculu çevrimiçi restoran oyunu. Unity 6, Netcode for GameObjects, Lobby + Relay, NavMesh müşteriler. Windows ve Android.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AhmetEminArslanbas/president-guard"><img src="https://github.com/AhmetEminArslanbas/president-guard/raw/main/docs/images/menu.png" alt="President Guard"></a>
-<b><a href="https://github.com/AhmetEminArslanbas/president-guard">President Guard</a></b> <sub>· 2026</sub><br>
-Başkanın konvoyunu koruduğun 3 bölümlük raylı nişancı oyunu.
-<br><br>
 <b><a href="https://github.com/AhmetEminArslanbas/outpost-fps-sandbox">Outpost: FPS Survival Sandbox</a></b> <sub>· 2023</sub><br>
 Silah, zombiler, Rust tarzı inşa, şifreli kapı ve araçlar.
 </td>
@@ -126,6 +122,11 @@ Silah, zombiler, Rust tarzı inşa, şifreli kapı ve araçlar.
 </table>
 
 ## 🛠️ Yazılım ve Otomasyon
+
+<a href="https://github.com/AhmetEminArslanbas/dev-board-simulator"><img src="https://github.com/AhmetEminArslanbas/dev-board-simulator/raw/main/docs/screenshot.png" alt="Geliştirici Kart Simülatörü"></a>
+
+**[dev-board-simulator](https://github.com/AhmetEminArslanbas/dev-board-simulator)** <sub>· 2026</sub>: Arduino Uno/Nano/Mega, Raspberry Pi Pico ve ESP32 için masaüstü devre simülatörü. Sketch gerçek derleyiciyle (arduino-cli) derlenir, makine kodu komut komut emüle edilir (avr8js, rp2040js, QEMU). 90+ parça, düğüm analiziyle elektriksel çözüm ve somut uyarılar, seri monitör, lojik analizör; Türkçe ve İngilizce arayüz. Electron + TypeScript.
+
 - [kahoot-ai-player](https://github.com/AhmetEminArslanbas/kahoot-ai-player) <sub>· 2026</sub>: Playwright ve dil modeliyle tek oyunculu Kahoot referans botu, çevrimdışı demo.
 - [mail-agent](https://github.com/AhmetEminArslanbas/mail-agent) <sub>· 2026</sub>: e-postayla yönetilen kodlama ajanı servisi. DKIM/DMARC doğrulama, SQLite kuyruk, kontrol paneli.
 
@@ -134,7 +135,7 @@ Silah, zombiler, Rust tarzı inşa, şifreli kapı ve araçlar.
 ## 🧰 Teknolojiler
 
 <table>
-<tr><td><b>Diller</b></td><td><img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"></td></tr>
+<tr><td><b>Diller</b></td><td><img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"></td></tr>
 <tr><td><b>Gömülü</b></td><td><img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"> <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"> <img src="https://img.shields.io/badge/FreeRTOS-3C873A?style=flat-square" alt="FreeRTOS"> <img src="https://img.shields.io/badge/LoRa-1F6FEB?style=flat-square" alt="LoRa"></td></tr>
 <tr><td><b>Robotik</b></td><td><img src="https://img.shields.io/badge/ArduPilot-1E3A5F?style=flat-square" alt="ArduPilot"> <img src="https://img.shields.io/badge/MAVLink-0B5394?style=flat-square" alt="MAVLink"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white" alt="YOLO"> <img src="https://img.shields.io/badge/WPILib-B22222?style=flat-square" alt="WPILib"></td></tr>
 <tr><td><b>Oyun</b></td><td><img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"> <img src="https://img.shields.io/badge/Netcode_for_GameObjects-222222?style=flat-square" alt="Netcode for GameObjects"></td></tr>

@@ -2,9 +2,9 @@
 
 # Ahmet Emin Arslanbaş
 
-**Bilgisayar Mühendisliği öğrencisi · İHA ve robotik yazılımı · Gömülü sistemler · Unity oyun geliştirme**
+**Bilgisayar Mühendisliği öğrencisi · Otonom İHA yazılımı · FPV pilotu (SHGM İHA-1) · Gömülü sistemler**
 
-Donanımla konuşan yazılımlar yazıyorum: uçuş ve kara araçları için kontrol kodu, mikrodenetleyici firmware'i, yer istasyonları ve oyunlar. Projelerimi mümkün olduğunca simülasyonla doğrulayıp gerçek donanıma taşıyorum.
+Donanımla konuşan yazılımlar yazıyorum: uçuş ve kara araçları için kontrol kodu, mikrodenetleyici firmware'i, yer istasyonları ve oyunlar. Projelerimi mümkün olduğunca simülasyonla doğrulayıp gerçek donanıma taşıyorum. 5 yıldır FPV pilotuyum ve SHGM İHA-1 sertifikam var; otonomi yazılımlarımı Raspberry Pi ve Jetson Orin Nano ile gerçek dronlarda uçuruyorum.
 
 [![E-posta](https://img.shields.io/badge/E--posta-ahmeteminarslanbas%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:ahmeteminarslanbas@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmet%20Emin%20Arslanba%C5%9F-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmet-emin-arslanba%C5%9F-342441272/)
@@ -27,7 +27,7 @@ Donanımla konuşan yazılımlar yazıyorum: uçuş ve kara araçları için kon
 | 🥇 **Türkiye 1.** | [TEKNOFEST Robolig Yarışması](https://www.teknofest.org/tr/yarismalar/teknofest-robolig-yarismasi/) · 2024 | Lise | Yazılımın tamamı, elektroniğin bir kısmı |
 | 🥇 **Türkiye 1.** | [17. Uluslararası MEB Robot Yarışması](https://robot.meb.gov.tr/yukleme/Robot2025/derece2025.pdf) · 2025 | Su Altı Robotu | Robot yazılımı ve elektroniği<br><sub>📂 [rov-control-station](https://github.com/AhmetEminArslanbas/rov-control-station)</sub> |
 | 🥇 **Türkiye 1.** · 🏅 **ASELSAN Özel Ödülü** | [16. Uluslararası MEB Robot Yarışması](https://kocaeli.gsb.gov.tr/HaberDetaylari/1/279514/kocaelinden-genc-mucitler-erzurumda-yarisiyor.aspx) · 2024 | Su Altı Robotu | Robot yazılımı ve elektroniği<br><sub>📂 [rov-control-station](https://github.com/AhmetEminArslanbas/rov-control-station)</sub> |
-| 🏅 **Türkiye 4.** | [TEKNOFEST Uluslararası İHA Yarışması](https://dumlupinargazetesi.com/teknofestte-dpu-ruzgari-13-takimla-finalde-yer-aldi) · 2026 | Serbest Görev | İHA ve İKA ana görev yazılımı<br><sub>**Takım kaptanı** · DPÜ KUASAR · CYGNUS</sub> |
+| 🏅 **Türkiye 4.** | [TEKNOFEST Uluslararası İHA Yarışması](https://dumlupinargazetesi.com/teknofestte-dpu-ruzgari-13-takimla-finalde-yer-aldi) · 2026 | Döner Kanat | İHA ve İKA ana görev yazılımı<br><sub>**Takım kaptanı** · DPÜ KUASAR · CYGNUS</sub> |
 | 🥇 **1.** | [İTÜ Robot Olimpiyatları (İTÜRO)](https://yerelhaber.net.tr/kartepe-belediyesi-genc-akademi-ogrencileri-itu-robot-olimpiyatlarinda-birincilik-elde-ederek-buyuk-bir-basariya-imza-attilar/) · 2024 | Arama Kurtarma · merdiven çıkan robot | Unity arayüzü ve Arduino yazılımı<br><sub>📂 [stair-climbing-robot](https://github.com/AhmetEminArslanbas/stair-climbing-robot)</sub> |
 | 🥈 **2.** | İTÜ Robot Olimpiyatları (İTÜRO) · 2025 | Arama Kurtarma · merdiven çıkan robot | Unity arayüzü ve Arduino yazılımı<br><sub>📂 [stair-climbing-robot](https://github.com/AhmetEminArslanbas/stair-climbing-robot)</sub> |
 | 🏅 **Jüri Özel Ödülü** | İTÜ Robot Olimpiyatları (İTÜRO) · 2025 | Trafik | Arduino yazılımı ve Raspberry Pi–Arduino haberleşmesi |

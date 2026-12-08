@@ -115,8 +115,9 @@ FIRST Robotics Competition 2023 (Charged Up) robot kodu: tank şasi, kol, tutucu
 1–4 oyunculu çevrimiçi restoran oyunu. Unity 6, Netcode for GameObjects, Lobby + Relay, NavMesh müşteriler. Windows ve Android.
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/AhmetEminArslanbas/outpost-fps-sandbox"><img src="https://github.com/AhmetEminArslanbas/outpost-fps-sandbox/raw/main/docs/images/gameplay.png" alt="Outpost"></a>
 <b><a href="https://github.com/AhmetEminArslanbas/outpost-fps-sandbox">Outpost: FPS Survival Sandbox</a></b> <sub>· 2023</sub><br>
-Silah, zombiler, Rust tarzı inşa, şifreli kapı ve araçlar.
+Silah, NavMesh zombiler, soket tabanlı yapı inşası, şifreli kapı ve sürülebilir araçlar. Unity 2021.3.
 </td>
 </tr>
 </table>
